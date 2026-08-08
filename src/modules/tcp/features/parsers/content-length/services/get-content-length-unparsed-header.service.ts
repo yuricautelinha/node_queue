@@ -1,4 +1,4 @@
-import { tupleIsString } from "../../../../helpers/index.js";
+import { tupleIsString } from "../../../../../../helpers/index.js";
 import type { TupleContentLengthUnparsed, TupleMaybeContentLengthUnparsed } from "../models.js";
 import { validateHeaderKeyIsContentLength } from "../validations.js";
 

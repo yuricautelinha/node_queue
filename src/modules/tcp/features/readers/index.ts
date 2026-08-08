@@ -1,4 +1,6 @@
-import { log, logError, stringifyObject, write } from "../../helpers/index.js";
+import { stringifyObject } from "../../../../helpers/index.js";
+import { log, logError } from "../../../../lib/logs/index.js";
+import { socketWrite } from "../../../helpers/index.js";
 import type { OnSocketDataHandler } from "./models.js";
 
 export const onSocketData: OnSocketDataHandler = function({
@@ -32,7 +34,7 @@ export const onSocketData: OnSocketDataHandler = function({
       try {
         const message = JSON.parse(body.toString());
 
-        write({ messages: ["Received complete message from ", id], socket });
+        socketWrite({ messages: ["Received complete message from ", id], socket });
 
         log("Received complete message from", id);
 
@@ -40,7 +42,7 @@ export const onSocketData: OnSocketDataHandler = function({
       } catch (error) {
         log("Invalid message from", id);
 
-        write({ messages: ["Failed ", id], socket });
+        socketWrite({ messages: ["Failed ", id], socket });
 
         logError("Could not parse message", error);
       } finally {

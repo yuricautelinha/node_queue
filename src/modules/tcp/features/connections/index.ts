@@ -1,6 +1,6 @@
 import net from "node:net";
 import crypt from "node:crypto";
-import { buildIdArray } from "../../helpers/index.js";
+import { buildIdArray } from "../../../../helpers/index.js";
 import type { Connection } from "./models.js";
 
 const connections: Connection[] = [];

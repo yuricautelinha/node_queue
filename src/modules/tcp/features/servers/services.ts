@@ -1,5 +1,6 @@
 import type { OnServerConnectionHandler, OnSocketCloseHandler } from "./models.js";
-import { log, stringifyObject } from "../../helpers/index.js";
+import { stringifyObject } from "../../../../helpers/index.js";
+import { log } from "../../../../lib/logs/index.js";
 
 export const onServerConnection: OnServerConnectionHandler = ({
   connections: {

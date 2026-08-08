@@ -1,4 +1,4 @@
-import { isString } from "../../../../helpers/index.js";
+import { isString } from "../../../../../../helpers/index.js";
 import type { TupleContentLengthUnparsed } from "../models.js";
 
 export type GetContentLengthUnparsedValue =

@@ -1,4 +1,4 @@
-import { testLog } from "../../../../helpers/index.js";
+import { testLog } from "../../../logs/index.js";
 import type { Execution } from "./models.js";
 import { pushFnToQueue, execute, executeTest } from "./services.js";
 

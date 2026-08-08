@@ -1,4 +1,4 @@
-import { log } from "../../../helpers/index.js";
+import { log } from "../../../../../lib/logs/index.js";
 import { END_OF_HEADER } from "./constants.js";
 import type { ParserContentLength } from "./models.js";
 import { getContentLengthUnparsedHeader, getContentLengthUnparsedValue, getContentLengthValue, getHeaderEnd } from "./services/index.js";

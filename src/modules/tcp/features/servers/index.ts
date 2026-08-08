@@ -1,6 +1,6 @@
 import net from "node:net";
 import type { StartServerHandler } from "./models.js";
-import { log } from "../../helpers/index.js";
+import { log } from "../../../../lib/logs/index.js";
 import { onServerConnection } from "./services.js";
 
 export const startServer: StartServerHandler = function({

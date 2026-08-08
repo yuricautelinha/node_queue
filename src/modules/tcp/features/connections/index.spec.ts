@@ -1,5 +1,5 @@
 import net from "node:net";
-import { afterEach, expect, test, run } from "../../lib/tests/index.js";
+import { afterEach, expect, test, run } from "../../../../lib/tests/index.js";
 import { addConnection, getConnectionById, getConnectionsIds, removeConnection } from "./index.js";
 
 afterEach("Should remove all connections", () => {
